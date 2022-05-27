@@ -1,2 +1,3 @@
 Welcome to the Recommender-Tool wiki!
-[[Text|Required files]]
+1. Required file [[formats|Required files]]
+2. Component [[overview|Component overview]]
