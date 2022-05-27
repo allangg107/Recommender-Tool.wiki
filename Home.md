@@ -83,4 +83,3 @@ The required input JSON data file has to follow the following format:
    }
  }
 ````
-TBD
