@@ -3,7 +3,7 @@ There are two required JSON files:
  * User setting file
  * Input JSON data file
 
-**User setting JSON file**
+### User setting JSON file
 * input_data_path (required, string): path to input data
 * customized_metric_score(optional, list): list of user-defined metric calculations. For each metric:
   * name (required, string): name of the metric
@@ -19,7 +19,7 @@ There are two required JSON files:
 * output (required, object):
   * output_file_path (required, string): indicate the relative path of where the output/recommendation would be saved. Default is the terminal or value "terminal"
 
-**Input JSON data file**
+###Input JSON data file###
 The required input JSON data file has to follow the following format:
 
 ````
