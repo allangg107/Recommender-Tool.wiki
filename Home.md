@@ -2,7 +2,9 @@ Welcome to the Recommender-Tool wiki!
 There are two required JSON files: 
  * User setting file
  * Input JSON data file
+
 **User setting JSON file**
+> block
 * input_data_path (required, string): path to input data
 * customized_metric_score(optional, list): list of user-defined metric calculations. For each metric:
  1. name (required, string): name of the metric
