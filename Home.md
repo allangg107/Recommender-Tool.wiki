@@ -6,7 +6,7 @@ There are two required JSON files:
 <\ol>
 <h6>Input JSON data file</h6>
 The required input JSON data file has to follow the following format:
-```
+````
 “data”: {
 	“<name_of_dataset>”: {
 		“<name_of_classifier>” : {
@@ -65,7 +65,7 @@ The required input JSON data file has to follow the following format:
 }
 }
 
-```
+````
 <h6>User setting JSON file</h6>
 The user setting JSON:
 input_data_path (required, string): path to input data
