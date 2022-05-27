@@ -6,11 +6,11 @@ There are two required JSON files:
 <\ol>
 <h6>Input JSON data file</h6>
 The required input JSON data file has to follow the following format:
-`"data": {
-	“<name_of_dataset>”: {
+`data: {
+	<name_of_dataset>: {
 		“<name_of_classifier>” : {
 			“baseline_performance”: {
-	“natural_accuracy”: float,
+	"natural_accuracy": float,
 	“natural_precision”: float,
 	“natural_recall”: float,
 	“natural_f1-score”: float,
