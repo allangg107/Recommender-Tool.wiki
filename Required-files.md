@@ -19,7 +19,7 @@ There are two required JSON files:
 * output (required, object):
   * output_file_path (required, string): indicate the relative path of where the output/recommendation would be saved. Default is the terminal or value "terminal"
 
-###Input JSON data file###
+### Input JSON data file
 The required input JSON data file has to follow the following format:
 
 ````
