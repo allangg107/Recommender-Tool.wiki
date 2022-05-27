@@ -79,10 +79,10 @@ _Component variables:_
 * `suffix`(optional, string): suffix for the temporary file (e.g, .py or .json)
 
 Public method `createTempFile`:
-Arguments:
-* `contentToWrite`(required, dictionary): dictionary or string to be saved to the temporary file
-Return None
+* Arguments:
+  * `contentToWrite`(required, dictionary): dictionary or string to be saved to the temporary file
+* Return None
 
 Public method `closeTempFile`:
-Arguments: None
-Return None
+* Arguments: None
+* Return None
