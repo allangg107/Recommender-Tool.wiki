@@ -4,12 +4,11 @@ There are two required JSON files:
  * Input JSON data file
 
 **User setting JSON file**
-> block
 * input_data_path (required, string): path to input data
 * customized_metric_score(optional, list): list of user-defined metric calculations. For each metric:
- 1. name (required, string): name of the metric
- 2. path (required, string): relative path to the implementation of metric calculation
- 3. scoreCalculatorParam (optional, object): parameters passed to the metric calculation
+ &nbsp1. name (required, string): name of the metric
+ &nbsp2. path (required, string): relative path to the implementation of metric calculation
+ &nbsp3. scoreCalculatorParam (optional, object): parameters passed to the metric calculation
 * solver (required, object):
  1. name (required, string): name of the constraint solver (e.g, PulP)
  2. path (required, string): relative path to the implementation of constraint solver
