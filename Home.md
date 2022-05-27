@@ -11,19 +11,4 @@ The required input JSON data file has to follow the following format:
 ```
 
 <h6>User setting JSON file</h6>
-The user setting JSON:
-input_data_path (required, string): path to input data
-customized_metric_score(optional, list): list of user-defined metric calculations. 
-For each metric:
-name (required, string): Name of the metric
-path (required, string): relative path to the implementation of metric calculation
-scoreCalculatorParam (optional, object): parameters passed to the metric calculation
-solver (required, object):
-name (required, string): name of the constraint solver (e.g, PulP)
-path (required, string): relative path to the implementation of constraint solver
-constraints (required, list): constraints object list. For each constraint object, it requires:
-constraint(required, string): name of the constraint (e.g, LpMaximize). Noticeably, the first constraint defines the optimization problem such as maximization or minimization. Later on, there shall be only one max or min constraint
-constraint_value: in case of inequality constraint, provide the threshold value.
-metric_name: metric that constraint will be applied to
-output (required, object):
-output_file_path (required, string): indicate the relative path of where the output/recommendation would be saved. Default is the terminal or value “terminal”
+
