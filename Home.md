@@ -6,9 +6,9 @@ There are two required JSON files:
 **User setting JSON file**
 * input_data_path (required, string): path to input data
 * customized_metric_score(optional, list): list of user-defined metric calculations. For each metric:
- &nbsp1. name (required, string): name of the metric
- &nbsp2. path (required, string): relative path to the implementation of metric calculation
- &nbsp3. scoreCalculatorParam (optional, object): parameters passed to the metric calculation
+ &nbsp;1. name (required, string): name of the metric
+ &nbsp;2. path (required, string): relative path to the implementation of metric calculation
+ &nbsp;3. scoreCalculatorParam (optional, object): parameters passed to the metric calculation
 * solver (required, object):
  1. name (required, string): name of the constraint solver (e.g, PulP)
  2. path (required, string): relative path to the implementation of constraint solver
