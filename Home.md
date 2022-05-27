@@ -6,22 +6,24 @@ There are two required JSON files:
 **User setting JSON file**
 * input_data_path (required, string): path to input data
 * customized_metric_score(optional, list): list of user-defined metric calculations. For each metric:
- &nbsp;1. name (required, string): name of the metric
- &nbsp;2. path (required, string): relative path to the implementation of metric calculation
- &nbsp;3. scoreCalculatorParam (optional, object): parameters passed to the metric calculation
+  * name (required, string): name of the metric
+  * path (required, string): relative path to the implementation of metric calculation
+  * scoreCalculatorParam (optional, object): parameters passed to the metric calculation
 * solver (required, object):
- 1. name (required, string): name of the constraint solver (e.g, PulP)
- 2. path (required, string): relative path to the implementation of constraint solver
- 3. constraints (required, list): constraints object list. For each constraint object, it requires:
+  * name (required, string): name of the constraint solver (e.g, PulP)
+  * path (required, string): relative path to the implementation of constraint solver
+  * constraints (required, list): constraints object list. For each constraint object, it requires:
   * constraint(required, string): name of the constraint (e.g, LpMaximize). Noticeably, the first constraint defines the optimization problem such as maximization or minimization. Later on, there shall be only one max or min constraint
   * constraint_value: in case of inequality constraint, provide the threshold value.
   * metric_name: metric that constraint will be applied to
 * output (required, object):
- * output_file_path (required, string): indicate the relative path of where the output/recommendation would be saved. Default is the terminal or value "terminal"
+  * output_file_path (required, string): indicate the relative path of where the output/recommendation would be saved. Default is the terminal or value "terminal"
+
 **Input JSON data file**
 The required input JSON data file has to follow the following format:
+<details>
 ```
-“data”: {
+"data": {
 	“<name_of_dataset>”: {
 		“<name_of_classifier>” : {
 			“baseline_performance”: {
@@ -77,6 +79,6 @@ The required input JSON data file has to follow the following format:
 }
 }
 }
-}	
+}
 ```
-
+<\details>
