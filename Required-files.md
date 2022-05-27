@@ -1,4 +1,3 @@
-Welcome to the Recommender-Tool wiki!
 There are two required JSON files: 
  * User setting file
  * Input JSON data file
